@@ -16,7 +16,7 @@ export default defineConfig({
         { src: 'icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
       ]
     },
-    workbox: { mode: 'development', navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'] }
+    workbox: { navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'] }
   })],
   build: { target: 'es2020', chunkSizeWarningLimit: 600 }
 })
