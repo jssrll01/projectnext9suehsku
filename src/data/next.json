@@ -1,1 +1,1952 @@
-{"project":"Next","description":"Web essentials directory","total":0,"categories":[],"items":[]}
+{
+  "project": "Next",
+  "description": "Web essentials directory: hosting, databases, auth, storage, payments and more.",
+  "total": 275,
+  "categories": [
+    "Hosting / Deployment",
+    "Cloud Providers",
+    "Databases",
+    "ORMs / Query Builders",
+    "Authentication",
+    "Media / File Storage",
+    "CDN / DNS / Domains",
+    "Email / Messaging / Notifications",
+    "Payments",
+    "Monitoring / Analytics",
+    "Git / CI/CD / DevOps",
+    "Frameworks / Runtimes",
+    "UI / Design",
+    "Data Fetching / Realtime / APIs",
+    "CMS / E-commerce",
+    "Search / AI",
+    "Dev Tooling / Testing",
+    "Misc Essentials"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Vercel",
+      "slug": "vercel",
+      "url": "https://vercel.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 2,
+      "name": "Netlify",
+      "slug": "netlify",
+      "url": "https://www.netlify.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 3,
+      "name": "Render",
+      "slug": "render",
+      "url": "https://render.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 4,
+      "name": "Railway",
+      "slug": "railway",
+      "url": "https://railway.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 5,
+      "name": "Fly.io",
+      "slug": "fly-io",
+      "url": "https://fly.io",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 6,
+      "name": "Heroku",
+      "slug": "heroku",
+      "url": "https://www.heroku.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 7,
+      "name": "Cloudflare Pages",
+      "slug": "cloudflare-pages",
+      "url": "https://pages.cloudflare.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 8,
+      "name": "Cloudflare Workers",
+      "slug": "cloudflare-workers",
+      "url": "https://workers.cloudflare.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 9,
+      "name": "DigitalOcean App Platform",
+      "slug": "digitalocean-app-platform",
+      "url": "https://www.digitalocean.com/products/app-platform",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 10,
+      "name": "Koyeb",
+      "slug": "koyeb",
+      "url": "https://www.koyeb.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 11,
+      "name": "Northflank",
+      "slug": "northflank",
+      "url": "https://northflank.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 12,
+      "name": "Zeabur",
+      "slug": "zeabur",
+      "url": "https://zeabur.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 13,
+      "name": "Deno Deploy",
+      "slug": "deno-deploy",
+      "url": "https://deno.com/deploy",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 14,
+      "name": "GitHub Pages",
+      "slug": "github-pages",
+      "url": "https://pages.github.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 15,
+      "name": "Firebase Hosting",
+      "slug": "firebase-hosting",
+      "url": "https://firebase.google.com/products/hosting",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 16,
+      "name": "AWS Amplify",
+      "slug": "aws-amplify",
+      "url": "https://aws.amazon.com/amplify",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 17,
+      "name": "Azure Static Web Apps",
+      "slug": "azure-static-web-apps",
+      "url": "https://azure.microsoft.com/products/app-service/static",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 18,
+      "name": "Google Cloud Run",
+      "slug": "google-cloud-run",
+      "url": "https://cloud.google.com/run",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 19,
+      "name": "Surge",
+      "slug": "surge",
+      "url": "https://surge.sh",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 20,
+      "name": "Coolify",
+      "slug": "coolify",
+      "url": "https://coolify.io",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 21,
+      "name": "Dokploy",
+      "slug": "dokploy",
+      "url": "https://dokploy.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 22,
+      "name": "Hostinger",
+      "slug": "hostinger",
+      "url": "https://www.hostinger.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 23,
+      "name": "Cloudways",
+      "slug": "cloudways",
+      "url": "https://www.cloudways.com",
+      "category": "Hosting / Deployment"
+    },
+    {
+      "id": 24,
+      "name": "AWS",
+      "slug": "aws",
+      "url": "https://aws.amazon.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 25,
+      "name": "Google Cloud",
+      "slug": "google-cloud",
+      "url": "https://cloud.google.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 26,
+      "name": "Microsoft Azure",
+      "slug": "microsoft-azure",
+      "url": "https://azure.microsoft.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 27,
+      "name": "DigitalOcean",
+      "slug": "digitalocean",
+      "url": "https://www.digitalocean.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 28,
+      "name": "Linode (Akamai)",
+      "slug": "linode-akamai",
+      "url": "https://www.linode.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 29,
+      "name": "Vultr",
+      "slug": "vultr",
+      "url": "https://www.vultr.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 30,
+      "name": "Hetzner",
+      "slug": "hetzner",
+      "url": "https://www.hetzner.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 31,
+      "name": "OVHcloud",
+      "slug": "ovhcloud",
+      "url": "https://www.ovhcloud.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 32,
+      "name": "Scaleway",
+      "slug": "scaleway",
+      "url": "https://www.scaleway.com",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 33,
+      "name": "Oracle Cloud",
+      "slug": "oracle-cloud",
+      "url": "https://www.oracle.com/cloud",
+      "category": "Cloud Providers"
+    },
+    {
+      "id": 34,
+      "name": "PostgreSQL",
+      "slug": "postgresql",
+      "url": "https://www.postgresql.org",
+      "category": "Databases"
+    },
+    {
+      "id": 35,
+      "name": "MySQL",
+      "slug": "mysql",
+      "url": "https://www.mysql.com",
+      "category": "Databases"
+    },
+    {
+      "id": 36,
+      "name": "MariaDB",
+      "slug": "mariadb",
+      "url": "https://mariadb.org",
+      "category": "Databases"
+    },
+    {
+      "id": 37,
+      "name": "SQLite",
+      "slug": "sqlite",
+      "url": "https://www.sqlite.org",
+      "category": "Databases"
+    },
+    {
+      "id": 38,
+      "name": "MongoDB",
+      "slug": "mongodb",
+      "url": "https://www.mongodb.com",
+      "category": "Databases"
+    },
+    {
+      "id": 39,
+      "name": "Redis",
+      "slug": "redis",
+      "url": "https://redis.io",
+      "category": "Databases"
+    },
+    {
+      "id": 40,
+      "name": "Supabase",
+      "slug": "supabase",
+      "url": "https://supabase.com",
+      "category": "Databases"
+    },
+    {
+      "id": 41,
+      "name": "Neon",
+      "slug": "neon",
+      "url": "https://neon.com",
+      "category": "Databases"
+    },
+    {
+      "id": 42,
+      "name": "PlanetScale",
+      "slug": "planetscale",
+      "url": "https://planetscale.com",
+      "category": "Databases"
+    },
+    {
+      "id": 43,
+      "name": "Turso",
+      "slug": "turso",
+      "url": "https://turso.tech",
+      "category": "Databases"
+    },
+    {
+      "id": 44,
+      "name": "CockroachDB",
+      "slug": "cockroachdb",
+      "url": "https://www.cockroachlabs.com",
+      "category": "Databases"
+    },
+    {
+      "id": 45,
+      "name": "Firestore",
+      "slug": "firestore",
+      "url": "https://firebase.google.com/products/firestore",
+      "category": "Databases"
+    },
+    {
+      "id": 46,
+      "name": "Upstash",
+      "slug": "upstash",
+      "url": "https://upstash.com",
+      "category": "Databases"
+    },
+    {
+      "id": 47,
+      "name": "Xata",
+      "slug": "xata",
+      "url": "https://xata.io",
+      "category": "Databases"
+    },
+    {
+      "id": 48,
+      "name": "Appwrite",
+      "slug": "appwrite",
+      "url": "https://appwrite.io",
+      "category": "Databases"
+    },
+    {
+      "id": 49,
+      "name": "PocketBase",
+      "slug": "pocketbase",
+      "url": "https://pocketbase.io",
+      "category": "Databases"
+    },
+    {
+      "id": 50,
+      "name": "Convex",
+      "slug": "convex",
+      "url": "https://www.convex.dev",
+      "category": "Databases"
+    },
+    {
+      "id": 51,
+      "name": "DynamoDB",
+      "slug": "dynamodb",
+      "url": "https://aws.amazon.com/dynamodb",
+      "category": "Databases"
+    },
+    {
+      "id": 52,
+      "name": "Apache Cassandra",
+      "slug": "apache-cassandra",
+      "url": "https://cassandra.apache.org",
+      "category": "Databases"
+    },
+    {
+      "id": 53,
+      "name": "Elasticsearch",
+      "slug": "elasticsearch",
+      "url": "https://www.elastic.co",
+      "category": "Databases"
+    },
+    {
+      "id": 54,
+      "name": "ClickHouse",
+      "slug": "clickhouse",
+      "url": "https://clickhouse.com",
+      "category": "Databases"
+    },
+    {
+      "id": 55,
+      "name": "TimescaleDB",
+      "slug": "timescaledb",
+      "url": "https://www.timescale.com",
+      "category": "Databases"
+    },
+    {
+      "id": 56,
+      "name": "Neo4j",
+      "slug": "neo4j",
+      "url": "https://neo4j.com",
+      "category": "Databases"
+    },
+    {
+      "id": 57,
+      "name": "SurrealDB",
+      "slug": "surrealdb",
+      "url": "https://surrealdb.com",
+      "category": "Databases"
+    },
+    {
+      "id": 58,
+      "name": "Nhost",
+      "slug": "nhost",
+      "url": "https://nhost.io",
+      "category": "Databases"
+    },
+    {
+      "id": 59,
+      "name": "Cloudflare D1",
+      "slug": "cloudflare-d1",
+      "url": "https://developers.cloudflare.com/d1",
+      "category": "Databases"
+    },
+    {
+      "id": 60,
+      "name": "Aiven",
+      "slug": "aiven",
+      "url": "https://aiven.io",
+      "category": "Databases"
+    },
+    {
+      "id": 61,
+      "name": "MongoDB Atlas",
+      "slug": "mongodb-atlas",
+      "url": "https://www.mongodb.com/atlas",
+      "category": "Databases"
+    },
+    {
+      "id": 62,
+      "name": "Valkey",
+      "slug": "valkey",
+      "url": "https://valkey.io",
+      "category": "Databases"
+    },
+    {
+      "id": 63,
+      "name": "Prisma Postgres",
+      "slug": "prisma-postgres",
+      "url": "https://www.prisma.io/postgres",
+      "category": "Databases"
+    },
+    {
+      "id": 64,
+      "name": "Prisma",
+      "slug": "prisma",
+      "url": "https://www.prisma.io",
+      "category": "ORMs / Query Builders"
+    },
+    {
+      "id": 65,
+      "name": "Drizzle ORM",
+      "slug": "drizzle-orm",
+      "url": "https://orm.drizzle.team",
+      "category": "ORMs / Query Builders"
+    },
+    {
+      "id": 66,
+      "name": "TypeORM",
+      "slug": "typeorm",
+      "url": "https://typeorm.io",
+      "category": "ORMs / Query Builders"
+    },
+    {
+      "id": 67,
+      "name": "Sequelize",
+      "slug": "sequelize",
+      "url": "https://sequelize.org",
+      "category": "ORMs / Query Builders"
+    },
+    {
+      "id": 68,
+      "name": "Mongoose",
+      "slug": "mongoose",
+      "url": "https://mongoosejs.com",
+      "category": "ORMs / Query Builders"
+    },
+    {
+      "id": 69,
+      "name": "SQLAlchemy",
+      "slug": "sqlalchemy",
+      "url": "https://www.sqlalchemy.org",
+      "category": "ORMs / Query Builders"
+    },
+    {
+      "id": 70,
+      "name": "Kysely",
+      "slug": "kysely",
+      "url": "https://kysely.dev",
+      "category": "ORMs / Query Builders"
+    },
+    {
+      "id": 71,
+      "name": "Clerk",
+      "slug": "clerk",
+      "url": "https://clerk.com",
+      "category": "Authentication"
+    },
+    {
+      "id": 72,
+      "name": "Auth0",
+      "slug": "auth0",
+      "url": "https://auth0.com",
+      "category": "Authentication"
+    },
+    {
+      "id": 73,
+      "name": "Firebase Auth",
+      "slug": "firebase-auth",
+      "url": "https://firebase.google.com/products/auth",
+      "category": "Authentication"
+    },
+    {
+      "id": 74,
+      "name": "Auth.js (NextAuth)",
+      "slug": "auth-js-nextauth",
+      "url": "https://authjs.dev",
+      "category": "Authentication"
+    },
+    {
+      "id": 75,
+      "name": "Better Auth",
+      "slug": "better-auth",
+      "url": "https://www.better-auth.com",
+      "category": "Authentication"
+    },
+    {
+      "id": 76,
+      "name": "Keycloak",
+      "slug": "keycloak",
+      "url": "https://www.keycloak.org",
+      "category": "Authentication"
+    },
+    {
+      "id": 77,
+      "name": "Okta",
+      "slug": "okta",
+      "url": "https://www.okta.com",
+      "category": "Authentication"
+    },
+    {
+      "id": 78,
+      "name": "Passport.js",
+      "slug": "passport-js",
+      "url": "https://www.passportjs.org",
+      "category": "Authentication"
+    },
+    {
+      "id": 79,
+      "name": "Stytch",
+      "slug": "stytch",
+      "url": "https://stytch.com",
+      "category": "Authentication"
+    },
+    {
+      "id": 80,
+      "name": "WorkOS",
+      "slug": "workos",
+      "url": "https://workos.com",
+      "category": "Authentication"
+    },
+    {
+      "id": 81,
+      "name": "Kinde",
+      "slug": "kinde",
+      "url": "https://kinde.com",
+      "category": "Authentication"
+    },
+    {
+      "id": 82,
+      "name": "Cloudinary",
+      "slug": "cloudinary",
+      "url": "https://cloudinary.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 83,
+      "name": "Imgix",
+      "slug": "imgix",
+      "url": "https://imgix.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 84,
+      "name": "ImageKit",
+      "slug": "imagekit",
+      "url": "https://imagekit.io",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 85,
+      "name": "AWS S3",
+      "slug": "aws-s3",
+      "url": "https://aws.amazon.com/s3",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 86,
+      "name": "Cloudflare R2",
+      "slug": "cloudflare-r2",
+      "url": "https://www.cloudflare.com/developer-platform/products/r2",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 87,
+      "name": "Backblaze B2",
+      "slug": "backblaze-b2",
+      "url": "https://www.backblaze.com/cloud-storage",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 88,
+      "name": "UploadThing",
+      "slug": "uploadthing",
+      "url": "https://uploadthing.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 89,
+      "name": "Uploadcare",
+      "slug": "uploadcare",
+      "url": "https://uploadcare.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 90,
+      "name": "Mux",
+      "slug": "mux",
+      "url": "https://www.mux.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 91,
+      "name": "Bunny.net",
+      "slug": "bunny-net",
+      "url": "https://bunny.net",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 92,
+      "name": "Vimeo",
+      "slug": "vimeo",
+      "url": "https://vimeo.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 93,
+      "name": "Filestack",
+      "slug": "filestack",
+      "url": "https://www.filestack.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 94,
+      "name": "Wasabi",
+      "slug": "wasabi",
+      "url": "https://wasabi.com",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 95,
+      "name": "MinIO",
+      "slug": "minio",
+      "url": "https://min.io",
+      "category": "Media / File Storage"
+    },
+    {
+      "id": 96,
+      "name": "Cloudflare",
+      "slug": "cloudflare",
+      "url": "https://www.cloudflare.com",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 97,
+      "name": "Fastly",
+      "slug": "fastly",
+      "url": "https://www.fastly.com",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 98,
+      "name": "Namecheap",
+      "slug": "namecheap",
+      "url": "https://www.namecheap.com",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 99,
+      "name": "GoDaddy",
+      "slug": "godaddy",
+      "url": "https://www.godaddy.com",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 100,
+      "name": "Porkbun",
+      "slug": "porkbun",
+      "url": "https://porkbun.com",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 101,
+      "name": "Squarespace Domains",
+      "slug": "squarespace-domains",
+      "url": "https://domains.squarespace.com",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 102,
+      "name": "AWS Route 53",
+      "slug": "aws-route-53",
+      "url": "https://aws.amazon.com/route53",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 103,
+      "name": "Let's Encrypt",
+      "slug": "let-s-encrypt",
+      "url": "https://letsencrypt.org",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 104,
+      "name": "Gandi",
+      "slug": "gandi",
+      "url": "https://www.gandi.net",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 105,
+      "name": "Name.com",
+      "slug": "name-com",
+      "url": "https://www.name.com",
+      "category": "CDN / DNS / Domains"
+    },
+    {
+      "id": 106,
+      "name": "Resend",
+      "slug": "resend",
+      "url": "https://resend.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 107,
+      "name": "SendGrid",
+      "slug": "sendgrid",
+      "url": "https://sendgrid.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 108,
+      "name": "Mailgun",
+      "slug": "mailgun",
+      "url": "https://www.mailgun.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 109,
+      "name": "Postmark",
+      "slug": "postmark",
+      "url": "https://postmarkapp.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 110,
+      "name": "Amazon SES",
+      "slug": "amazon-ses",
+      "url": "https://aws.amazon.com/ses",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 111,
+      "name": "Brevo",
+      "slug": "brevo",
+      "url": "https://www.brevo.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 112,
+      "name": "Mailchimp",
+      "slug": "mailchimp",
+      "url": "https://mailchimp.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 113,
+      "name": "Loops",
+      "slug": "loops",
+      "url": "https://loops.so",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 114,
+      "name": "Nodemailer",
+      "slug": "nodemailer",
+      "url": "https://nodemailer.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 115,
+      "name": "React Email",
+      "slug": "react-email",
+      "url": "https://react.email",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 116,
+      "name": "Mailtrap",
+      "slug": "mailtrap",
+      "url": "https://mailtrap.io",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 117,
+      "name": "Customer.io",
+      "slug": "customer-io",
+      "url": "https://customer.io",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 118,
+      "name": "Twilio",
+      "slug": "twilio",
+      "url": "https://www.twilio.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 119,
+      "name": "OneSignal",
+      "slug": "onesignal",
+      "url": "https://onesignal.com",
+      "category": "Email / Messaging / Notifications"
+    },
+    {
+      "id": 120,
+      "name": "Stripe",
+      "slug": "stripe",
+      "url": "https://stripe.com",
+      "category": "Payments"
+    },
+    {
+      "id": 121,
+      "name": "PayPal",
+      "slug": "paypal",
+      "url": "https://www.paypal.com",
+      "category": "Payments"
+    },
+    {
+      "id": 122,
+      "name": "Paddle",
+      "slug": "paddle",
+      "url": "https://www.paddle.com",
+      "category": "Payments"
+    },
+    {
+      "id": 123,
+      "name": "Lemon Squeezy",
+      "slug": "lemon-squeezy",
+      "url": "https://www.lemonsqueezy.com",
+      "category": "Payments"
+    },
+    {
+      "id": 124,
+      "name": "Razorpay",
+      "slug": "razorpay",
+      "url": "https://razorpay.com",
+      "category": "Payments"
+    },
+    {
+      "id": 125,
+      "name": "Square",
+      "slug": "square",
+      "url": "https://squareup.com",
+      "category": "Payments"
+    },
+    {
+      "id": 126,
+      "name": "Flutterwave",
+      "slug": "flutterwave",
+      "url": "https://flutterwave.com",
+      "category": "Payments"
+    },
+    {
+      "id": 127,
+      "name": "Paystack",
+      "slug": "paystack",
+      "url": "https://paystack.com",
+      "category": "Payments"
+    },
+    {
+      "id": 128,
+      "name": "Polar",
+      "slug": "polar",
+      "url": "https://polar.sh",
+      "category": "Payments"
+    },
+    {
+      "id": 129,
+      "name": "Adyen",
+      "slug": "adyen",
+      "url": "https://www.adyen.com",
+      "category": "Payments"
+    },
+    {
+      "id": 130,
+      "name": "Mollie",
+      "slug": "mollie",
+      "url": "https://www.mollie.com",
+      "category": "Payments"
+    },
+    {
+      "id": 131,
+      "name": "Sentry",
+      "slug": "sentry",
+      "url": "https://sentry.io",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 132,
+      "name": "Datadog",
+      "slug": "datadog",
+      "url": "https://www.datadoghq.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 133,
+      "name": "New Relic",
+      "slug": "new-relic",
+      "url": "https://newrelic.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 134,
+      "name": "LogRocket",
+      "slug": "logrocket",
+      "url": "https://logrocket.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 135,
+      "name": "Grafana",
+      "slug": "grafana",
+      "url": "https://grafana.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 136,
+      "name": "Prometheus",
+      "slug": "prometheus",
+      "url": "https://prometheus.io",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 137,
+      "name": "PostHog",
+      "slug": "posthog",
+      "url": "https://posthog.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 138,
+      "name": "Better Stack",
+      "slug": "better-stack",
+      "url": "https://betterstack.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 139,
+      "name": "UptimeRobot",
+      "slug": "uptimerobot",
+      "url": "https://uptimerobot.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 140,
+      "name": "Axiom",
+      "slug": "axiom",
+      "url": "https://axiom.co",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 141,
+      "name": "Mixpanel",
+      "slug": "mixpanel",
+      "url": "https://mixpanel.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 142,
+      "name": "Amplitude",
+      "slug": "amplitude",
+      "url": "https://amplitude.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 143,
+      "name": "Google Analytics",
+      "slug": "google-analytics",
+      "url": "https://analytics.google.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 144,
+      "name": "Plausible",
+      "slug": "plausible",
+      "url": "https://plausible.io",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 145,
+      "name": "Umami",
+      "slug": "umami",
+      "url": "https://umami.is",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 146,
+      "name": "Hotjar",
+      "slug": "hotjar",
+      "url": "https://www.hotjar.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 147,
+      "name": "Rollbar",
+      "slug": "rollbar",
+      "url": "https://rollbar.com",
+      "category": "Monitoring / Analytics"
+    },
+    {
+      "id": 148,
+      "name": "GitHub",
+      "slug": "github",
+      "url": "https://github.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 149,
+      "name": "GitLab",
+      "slug": "gitlab",
+      "url": "https://gitlab.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 150,
+      "name": "Bitbucket",
+      "slug": "bitbucket",
+      "url": "https://bitbucket.org",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 151,
+      "name": "GitHub Actions",
+      "slug": "github-actions",
+      "url": "https://github.com/features/actions",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 152,
+      "name": "CircleCI",
+      "slug": "circleci",
+      "url": "https://circleci.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 153,
+      "name": "Jenkins",
+      "slug": "jenkins",
+      "url": "https://www.jenkins.io",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 154,
+      "name": "Docker",
+      "slug": "docker",
+      "url": "https://www.docker.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 155,
+      "name": "Docker Hub",
+      "slug": "docker-hub",
+      "url": "https://hub.docker.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 156,
+      "name": "Kubernetes",
+      "slug": "kubernetes",
+      "url": "https://kubernetes.io",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 157,
+      "name": "Terraform",
+      "slug": "terraform",
+      "url": "https://developer.hashicorp.com/terraform",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 158,
+      "name": "Pulumi",
+      "slug": "pulumi",
+      "url": "https://www.pulumi.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 159,
+      "name": "Ansible",
+      "slug": "ansible",
+      "url": "https://www.ansible.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 160,
+      "name": "Codeberg",
+      "slug": "codeberg",
+      "url": "https://codeberg.org",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 161,
+      "name": "Gitea",
+      "slug": "gitea",
+      "url": "https://about.gitea.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 162,
+      "name": "Buildkite",
+      "slug": "buildkite",
+      "url": "https://buildkite.com",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 163,
+      "name": "Portainer",
+      "slug": "portainer",
+      "url": "https://www.portainer.io",
+      "category": "Git / CI/CD / DevOps"
+    },
+    {
+      "id": 164,
+      "name": "React",
+      "slug": "react",
+      "url": "https://react.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 165,
+      "name": "Next.js",
+      "slug": "next-js",
+      "url": "https://nextjs.org",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 166,
+      "name": "Vue",
+      "slug": "vue",
+      "url": "https://vuejs.org",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 167,
+      "name": "Nuxt",
+      "slug": "nuxt",
+      "url": "https://nuxt.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 168,
+      "name": "Svelte",
+      "slug": "svelte",
+      "url": "https://svelte.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 169,
+      "name": "SvelteKit",
+      "slug": "sveltekit",
+      "url": "https://svelte.dev/docs/kit",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 170,
+      "name": "Angular",
+      "slug": "angular",
+      "url": "https://angular.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 171,
+      "name": "Astro",
+      "slug": "astro",
+      "url": "https://astro.build",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 172,
+      "name": "Remix",
+      "slug": "remix",
+      "url": "https://remix.run",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 173,
+      "name": "React Router",
+      "slug": "react-router",
+      "url": "https://reactrouter.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 174,
+      "name": "SolidJS",
+      "slug": "solidjs",
+      "url": "https://www.solidjs.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 175,
+      "name": "Qwik",
+      "slug": "qwik",
+      "url": "https://qwik.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 176,
+      "name": "Vite",
+      "slug": "vite",
+      "url": "https://vite.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 177,
+      "name": "Node.js",
+      "slug": "node-js",
+      "url": "https://nodejs.org",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 178,
+      "name": "Express",
+      "slug": "express",
+      "url": "https://expressjs.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 179,
+      "name": "NestJS",
+      "slug": "nestjs",
+      "url": "https://nestjs.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 180,
+      "name": "Fastify",
+      "slug": "fastify",
+      "url": "https://fastify.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 181,
+      "name": "Hono",
+      "slug": "hono",
+      "url": "https://hono.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 182,
+      "name": "Deno",
+      "slug": "deno",
+      "url": "https://deno.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 183,
+      "name": "Bun",
+      "slug": "bun",
+      "url": "https://bun.sh",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 184,
+      "name": "Django",
+      "slug": "django",
+      "url": "https://www.djangoproject.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 185,
+      "name": "Flask",
+      "slug": "flask",
+      "url": "https://flask.palletsprojects.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 186,
+      "name": "FastAPI",
+      "slug": "fastapi",
+      "url": "https://fastapi.tiangolo.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 187,
+      "name": "Laravel",
+      "slug": "laravel",
+      "url": "https://laravel.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 188,
+      "name": "Ruby on Rails",
+      "slug": "ruby-on-rails",
+      "url": "https://rubyonrails.org",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 189,
+      "name": "Spring Boot",
+      "slug": "spring-boot",
+      "url": "https://spring.io/projects/spring-boot",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 190,
+      "name": "ASP.NET",
+      "slug": "asp-net",
+      "url": "https://dotnet.microsoft.com/apps/aspnet",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 191,
+      "name": "Gatsby",
+      "slug": "gatsby",
+      "url": "https://www.gatsbyjs.com",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 192,
+      "name": "Eleventy",
+      "slug": "eleventy",
+      "url": "https://www.11ty.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 193,
+      "name": "Hugo",
+      "slug": "hugo",
+      "url": "https://gohugo.io",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 194,
+      "name": "Expo",
+      "slug": "expo",
+      "url": "https://expo.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 195,
+      "name": "React Native",
+      "slug": "react-native",
+      "url": "https://reactnative.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 196,
+      "name": "Flutter",
+      "slug": "flutter",
+      "url": "https://flutter.dev",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 197,
+      "name": "Electron",
+      "slug": "electron",
+      "url": "https://www.electronjs.org",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 198,
+      "name": "Tauri",
+      "slug": "tauri",
+      "url": "https://tauri.app",
+      "category": "Frameworks / Runtimes"
+    },
+    {
+      "id": 199,
+      "name": "Tailwind CSS",
+      "slug": "tailwind-css",
+      "url": "https://tailwindcss.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 200,
+      "name": "shadcn/ui",
+      "slug": "shadcn-ui",
+      "url": "https://ui.shadcn.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 201,
+      "name": "Bootstrap",
+      "slug": "bootstrap",
+      "url": "https://getbootstrap.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 202,
+      "name": "Material UI",
+      "slug": "material-ui",
+      "url": "https://mui.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 203,
+      "name": "Chakra UI",
+      "slug": "chakra-ui",
+      "url": "https://chakra-ui.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 204,
+      "name": "Radix UI",
+      "slug": "radix-ui",
+      "url": "https://www.radix-ui.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 205,
+      "name": "Ant Design",
+      "slug": "ant-design",
+      "url": "https://ant.design",
+      "category": "UI / Design"
+    },
+    {
+      "id": 206,
+      "name": "DaisyUI",
+      "slug": "daisyui",
+      "url": "https://daisyui.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 207,
+      "name": "Headless UI",
+      "slug": "headless-ui",
+      "url": "https://headlessui.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 208,
+      "name": "Motion (Framer Motion)",
+      "slug": "motion-framer-motion",
+      "url": "https://motion.dev",
+      "category": "UI / Design"
+    },
+    {
+      "id": 209,
+      "name": "Lucide Icons",
+      "slug": "lucide-icons",
+      "url": "https://lucide.dev",
+      "category": "UI / Design"
+    },
+    {
+      "id": 210,
+      "name": "Font Awesome",
+      "slug": "font-awesome",
+      "url": "https://fontawesome.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 211,
+      "name": "Google Fonts",
+      "slug": "google-fonts",
+      "url": "https://fonts.google.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 212,
+      "name": "Figma",
+      "slug": "figma",
+      "url": "https://www.figma.com",
+      "category": "UI / Design"
+    },
+    {
+      "id": 213,
+      "name": "TanStack Query",
+      "slug": "tanstack-query",
+      "url": "https://tanstack.com/query",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 214,
+      "name": "Redux",
+      "slug": "redux",
+      "url": "https://redux.js.org",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 215,
+      "name": "Zustand",
+      "slug": "zustand",
+      "url": "https://zustand.docs.pmnd.rs",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 216,
+      "name": "tRPC",
+      "slug": "trpc",
+      "url": "https://trpc.io",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 217,
+      "name": "GraphQL",
+      "slug": "graphql",
+      "url": "https://graphql.org",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 218,
+      "name": "Apollo",
+      "slug": "apollo",
+      "url": "https://www.apollographql.com",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 219,
+      "name": "Zod",
+      "slug": "zod",
+      "url": "https://zod.dev",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 220,
+      "name": "Socket.IO",
+      "slug": "socket-io",
+      "url": "https://socket.io",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 221,
+      "name": "Pusher",
+      "slug": "pusher",
+      "url": "https://pusher.com",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 222,
+      "name": "Ably",
+      "slug": "ably",
+      "url": "https://ably.com",
+      "category": "Data Fetching / Realtime / APIs"
+    },
+    {
+      "id": 223,
+      "name": "Contentful",
+      "slug": "contentful",
+      "url": "https://www.contentful.com",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 224,
+      "name": "Sanity",
+      "slug": "sanity",
+      "url": "https://www.sanity.io",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 225,
+      "name": "Strapi",
+      "slug": "strapi",
+      "url": "https://strapi.io",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 226,
+      "name": "Payload CMS",
+      "slug": "payload-cms",
+      "url": "https://payloadcms.com",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 227,
+      "name": "WordPress",
+      "slug": "wordpress",
+      "url": "https://wordpress.org",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 228,
+      "name": "Ghost",
+      "slug": "ghost",
+      "url": "https://ghost.org",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 229,
+      "name": "Directus",
+      "slug": "directus",
+      "url": "https://directus.io",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 230,
+      "name": "Storyblok",
+      "slug": "storyblok",
+      "url": "https://www.storyblok.com",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 231,
+      "name": "Prismic",
+      "slug": "prismic",
+      "url": "https://prismic.io",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 232,
+      "name": "Webflow",
+      "slug": "webflow",
+      "url": "https://webflow.com",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 233,
+      "name": "Shopify",
+      "slug": "shopify",
+      "url": "https://www.shopify.com",
+      "category": "CMS / E-commerce"
+    },
+    {
+      "id": 234,
+      "name": "Algolia",
+      "slug": "algolia",
+      "url": "https://www.algolia.com",
+      "category": "Search / AI"
+    },
+    {
+      "id": 235,
+      "name": "Meilisearch",
+      "slug": "meilisearch",
+      "url": "https://www.meilisearch.com",
+      "category": "Search / AI"
+    },
+    {
+      "id": 236,
+      "name": "Typesense",
+      "slug": "typesense",
+      "url": "https://typesense.org",
+      "category": "Search / AI"
+    },
+    {
+      "id": 237,
+      "name": "OpenAI API",
+      "slug": "openai-api",
+      "url": "https://platform.openai.com",
+      "category": "Search / AI"
+    },
+    {
+      "id": 238,
+      "name": "Anthropic API",
+      "slug": "anthropic-api",
+      "url": "https://www.anthropic.com/api",
+      "category": "Search / AI"
+    },
+    {
+      "id": 239,
+      "name": "Google Gemini API",
+      "slug": "google-gemini-api",
+      "url": "https://ai.google.dev",
+      "category": "Search / AI"
+    },
+    {
+      "id": 240,
+      "name": "Hugging Face",
+      "slug": "hugging-face",
+      "url": "https://huggingface.co",
+      "category": "Search / AI"
+    },
+    {
+      "id": 241,
+      "name": "Replicate",
+      "slug": "replicate",
+      "url": "https://replicate.com",
+      "category": "Search / AI"
+    },
+    {
+      "id": 242,
+      "name": "Pinecone",
+      "slug": "pinecone",
+      "url": "https://www.pinecone.io",
+      "category": "Search / AI"
+    },
+    {
+      "id": 243,
+      "name": "Vercel AI SDK",
+      "slug": "vercel-ai-sdk",
+      "url": "https://ai-sdk.dev",
+      "category": "Search / AI"
+    },
+    {
+      "id": 244,
+      "name": "LangChain",
+      "slug": "langchain",
+      "url": "https://www.langchain.com",
+      "category": "Search / AI"
+    },
+    {
+      "id": 245,
+      "name": "Groq",
+      "slug": "groq",
+      "url": "https://groq.com",
+      "category": "Search / AI"
+    },
+    {
+      "id": 246,
+      "name": "OpenRouter",
+      "slug": "openrouter",
+      "url": "https://openrouter.ai",
+      "category": "Search / AI"
+    },
+    {
+      "id": 247,
+      "name": "Jest",
+      "slug": "jest",
+      "url": "https://jestjs.io",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 248,
+      "name": "Vitest",
+      "slug": "vitest",
+      "url": "https://vitest.dev",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 249,
+      "name": "Playwright",
+      "slug": "playwright",
+      "url": "https://playwright.dev",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 250,
+      "name": "Cypress",
+      "slug": "cypress",
+      "url": "https://www.cypress.io",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 251,
+      "name": "Postman",
+      "slug": "postman",
+      "url": "https://www.postman.com",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 252,
+      "name": "Swagger",
+      "slug": "swagger",
+      "url": "https://swagger.io",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 253,
+      "name": "Storybook",
+      "slug": "storybook",
+      "url": "https://storybook.js.org",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 254,
+      "name": "ESLint",
+      "slug": "eslint",
+      "url": "https://eslint.org",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 255,
+      "name": "Prettier",
+      "slug": "prettier",
+      "url": "https://prettier.io",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 256,
+      "name": "TypeScript",
+      "slug": "typescript",
+      "url": "https://www.typescriptlang.org",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 257,
+      "name": "npm",
+      "slug": "npm",
+      "url": "https://www.npmjs.com",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 258,
+      "name": "pnpm",
+      "slug": "pnpm",
+      "url": "https://pnpm.io",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 259,
+      "name": "Yarn",
+      "slug": "yarn",
+      "url": "https://yarnpkg.com",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 260,
+      "name": "Turborepo",
+      "slug": "turborepo",
+      "url": "https://turborepo.com",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 261,
+      "name": "Nx",
+      "slug": "nx",
+      "url": "https://nx.dev",
+      "category": "Dev Tooling / Testing"
+    },
+    {
+      "id": 262,
+      "name": "Mapbox",
+      "slug": "mapbox",
+      "url": "https://www.mapbox.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 263,
+      "name": "Leaflet",
+      "slug": "leaflet",
+      "url": "https://leafletjs.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 264,
+      "name": "ngrok",
+      "slug": "ngrok",
+      "url": "https://ngrok.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 265,
+      "name": "Inngest",
+      "slug": "inngest",
+      "url": "https://www.inngest.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 266,
+      "name": "Trigger.dev",
+      "slug": "trigger-dev",
+      "url": "https://trigger.dev",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 267,
+      "name": "n8n",
+      "slug": "n8n",
+      "url": "https://n8n.io",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 268,
+      "name": "hCaptcha",
+      "slug": "hcaptcha",
+      "url": "https://www.hcaptcha.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 269,
+      "name": "Cloudflare Turnstile",
+      "slug": "cloudflare-turnstile",
+      "url": "https://www.cloudflare.com/application-services/products/turnstile",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 270,
+      "name": "Doppler",
+      "slug": "doppler",
+      "url": "https://www.doppler.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 271,
+      "name": "Formspree",
+      "slug": "formspree",
+      "url": "https://formspree.io",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 272,
+      "name": "Crisp",
+      "slug": "crisp",
+      "url": "https://crisp.chat",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 273,
+      "name": "Intercom",
+      "slug": "intercom",
+      "url": "https://www.intercom.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 274,
+      "name": "LaunchDarkly",
+      "slug": "launchdarkly",
+      "url": "https://launchdarkly.com",
+      "category": "Misc Essentials"
+    },
+    {
+      "id": 275,
+      "name": "Zapier",
+      "slug": "zapier",
+      "url": "https://zapier.com",
+      "category": "Misc Essentials"
+    }
+  ]
+}
