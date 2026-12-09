@@ -24,7 +24,7 @@
 .w { display: inline-block; opacity: 0; animation: enter .5s var(--ease) forwards; margin-right: .3em; }
 .type { display: inline-block; white-space: nowrap; clip-path: inset(0 100% 0 0); animation: clip 2s steps(var(--ch)) .4s forwards; font: .8125rem var(--font-mono); color: var(--accent); }
 .stagger { opacity: 0; animation: enter .35s var(--ease) forwards; }
-.reveal { opacity: 0; transform: translateY(12px); transition: opacity .4s var(--ease), transform .4s var(--ease); } .reveal.in { opacity: 1; transform: none; }
+.reveal { opacity: 1; transform: none; transition: opacity .4s var(--ease), transform .4s var(--ease); } .reveal.in { opacity: 1; transform: none; }
 .spin { animation: spin 1s linear infinite; }
 
 .rackhead { display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-3); }
